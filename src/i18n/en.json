@@ -1,0 +1,149 @@
+{
+  "app": { "name": "Greenhouse Pulse" },
+  "nav": {
+    "dashboard": "Greenhouse",
+    "history": "History",
+    "crop": "Crop",
+    "alerts": "Alerts",
+    "settings": "Settings"
+  },
+  "common": { "retry": "Retry", "loading": "Loading…" },
+  "conn": {
+    "connected": "Sensor online",
+    "connecting": "Connecting…",
+    "disconnected": "Not connected",
+    "error": "Connection error"
+  },
+  "fresh": {
+    "justNow": "Updated just now",
+    "agoSeconds_one": "Updated {{count}} sec ago",
+    "agoSeconds_few": "Updated {{count}} sec ago",
+    "agoSeconds_many": "Updated {{count}} sec ago",
+    "agoSeconds_other": "Updated {{count}} sec ago",
+    "agoMinutes_one": "Updated {{count}} min ago",
+    "agoMinutes_few": "Updated {{count}} min ago",
+    "agoMinutes_many": "Updated {{count}} min ago",
+    "agoMinutes_other": "Updated {{count}} min ago",
+    "stale": "No fresh data"
+  },
+  "level": {
+    "ok": "OK",
+    "warn": "Warning",
+    "critical": "Critical",
+    "offline": "Offline"
+  },
+  "status": {
+    "msg": {
+      "ok": "Everything is fine",
+      "offline": "No connection to the sensor",
+      "warn": {
+        "high": "{{metric}} is near the upper limit",
+        "low": "{{metric}} is near the lower limit"
+      },
+      "critical": {
+        "high": "{{metric}} is above normal",
+        "low": "{{metric}} is below normal"
+      }
+    }
+  },
+  "metrics": {
+    "temperature": "Soil temperature",
+    "soilMoisture": "Soil moisture",
+    "ec": "Soil fertilizer (EC)",
+    "ph": "Soil acidity (pH)",
+    "airTemperature": "Air temperature",
+    "airHumidity": "Air humidity"
+  },
+  "actions": {
+    "ventilate": "Ventilate the greenhouse",
+    "heat": "Warm up the greenhouse or cover the soil",
+    "water": "Water the plants",
+    "pauseWatering": "Pause watering, let the soil dry out",
+    "fertilize": "Time to feed the plants",
+    "flushSoil": "Flush the soil with clean water — too much fertilizer",
+    "phHigh": "Soil is too alkaline — ask an agronomist how to acidify",
+    "phLow": "Soil is too acidic — ask an agronomist how to deacidify",
+    "mistAir": "Humidify the air (misting)",
+    "checkConnection": "Check the sensor and connection"
+  },
+  "dash": {
+    "whatToDo": "What to do",
+    "noData": "No data yet",
+    "noDataHint": "Cards will appear here as soon as the sensor sends its first readings.",
+    "trend": { "up": "Rising over the hour", "down": "Falling over the hour", "flat": "Stable over the hour" },
+    "norm": "Normal: {{min}}–{{max}} {{unit}}",
+    "noNorm": "No normal range"
+  },
+  "hist": {
+    "title": "History",
+    "range": { "1h": "1 h", "24h": "24 h", "7d": "7 d", "30d": "30 d" },
+    "min": "Min",
+    "max": "Max",
+    "avg": "Avg",
+    "csv": "Download CSV",
+    "noData": "No data for this period",
+    "error": "Failed to load history"
+  },
+  "crop": {
+    "title": "Crop",
+    "selected": "Selected",
+    "rangesTitle": "Optimal ranges",
+    "note": "Changing the crop updates normal ranges and recommendations across the app."
+  },
+  "crops": {
+    "tomato": "Tomatoes",
+    "cucumber": "Cucumbers",
+    "pepper": "Peppers",
+    "strawberry": "Strawberry",
+    "greens": "Greens"
+  },
+  "alerts": {
+    "title": "Alerts",
+    "empty": "All quiet — no events yet.",
+    "eventOut": "{{metric}} out of range: {{value}} {{unit}}",
+    "eventBack": "{{metric}} back to normal: {{value}} {{unit}}",
+    "clear": "Clear",
+    "thrTitle": "Alert thresholds",
+    "thrHint": "By default the selected crop's ranges are used. You can set your own.",
+    "thrUseCrop": "Use crop ranges",
+    "thrCustom": "Custom thresholds",
+    "min": "Min",
+    "max": "Max",
+    "tgTitle": "Telegram notifications",
+    "tgDesc": "Telegram notifications will be connected via the cloud later.",
+    "tgSoon": "Soon"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeAuto": "Auto",
+    "font": "Font size",
+    "fontNormal": "Normal",
+    "fontLarge": "Large",
+    "ghName": "Greenhouse name",
+    "sensorName": "Sensor name",
+    "dev": "Developer",
+    "source": "Data source",
+    "sourceSimulator": "Simulator",
+    "sourceSerial": "Arduino (Serial)",
+    "sourceRest": "Cloud (REST)",
+    "simOnlyTemp": "Temperature only (like the real sensor)",
+    "baud": "Baud rate",
+    "connectSensor": "Connect sensor",
+    "disconnectSensor": "Disconnect",
+    "serialUnsupported": "This browser does not support direct sensor connection. Open in Chrome or Edge.",
+    "version": "Version",
+    "devHint": "Tap the version 5 times to unlock developer mode",
+    "devOn": "Developer mode enabled"
+  },
+  "serial": {
+    "cancelled": "Port selection cancelled.",
+    "busy": "The port is busy in another program. Close the serial monitor and try again.",
+    "disconnected": "Device disconnected. Check the cable and reconnect.",
+    "unsupported": "This browser does not support direct sensor connection. Open in Chrome or Edge.",
+    "failed": "Failed to connect to the sensor."
+  }
+}

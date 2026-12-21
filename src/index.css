@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-cream text-stone-900 dark:bg-stone-950 dark:text-stone-100;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Плавная смена значений */
+.value-fade {
+  transition: color 250ms ease, transform 250ms ease;
+}
+
+/* Скелетоны */
+@keyframes shimmer {
+  0% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+.skeleton {
+  animation: shimmer 1.4s ease-in-out infinite;
+  @apply bg-stone-200 dark:bg-stone-700;
+}
+
+/* Учёт prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Отступ под нижнюю навигацию + safe-area */
+.page-bottom-pad {
+  padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+}
